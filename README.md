@@ -13,3 +13,9 @@
 - [x] Python
 - [ ] Lua
 - [ ] GML
+
+<h2>-Projects/future projects I want to try-</h2>
+
+- [ ] A game made with GML
+- [ ] A game made with Lua
+- [ ] A mod for a game
